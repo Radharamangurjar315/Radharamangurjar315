@@ -4,7 +4,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Final-year **B.Tech CSIT** student  
+- 🎓 **B.Tech CSIT** 2026 Graduate
 - 💻 Skilled in **MERN Stack**, HTML, CSS, Tailwind, Material UI, **JavaScript**, Python, **REST APIs**, Docker Basics  
 - ☁ **AWS Certified Cloud Practitioner** – Cloud deployment & architecture knowledge  
 - 🛠 Projects: **Residential Society Management System (RSMS)** & **Krishi Molya – Crop Price Prediction Tool**  
